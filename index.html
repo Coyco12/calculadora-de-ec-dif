@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Ecuaciones Diferenciales</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        input[type="text"] { width: 65px; text-align: center; padding: 5px; }
+        .resultado { 
+            margin-top: 20px; 
+            padding: 15px; 
+            background-color: #f4f4f9; 
+            border-left: 4px solid #4CAF50; 
+            font-size: 1.1em; 
+        }
+
+        h1{
+            font-family: 'Times New Roman';
+            text-align: center;
+            color: #991A00;
+        }
+    </style>
+</head>  
+<body>
+    <h1>Solucion general de una ecuacion diferencial lineal de 2° orden </h1>
+    <p>Este programa te da la solcion general de una ecuacion de segundo grado</p>
+
+    <div>
+        <p id="ayudaFracciones" style="color: #555; font-size: 0.9em;">
+             Puedes escribir enteros, decimales exactos o fracciones como <b>1/2</b> o <b>-3/4</b>.
+        </p>
+        <br>
+
+        <input type="text" id="c2" placeholder="0"> y'' + 
+        <input type="text" id="c1" placeholder="0"> y' + 
+        <input type="text" id="c0" placeholder="0"> y = 0
+        <br><br>
+        
+        <button id="submit">Resolver Ecuación Homogénea</button>
+    </div>
+
+    <div id="salida" class="resultado" style="display:none;"></div>
+
+    <!-- Enlace al archivo JavaScript externo -->
+    <script src="backend.js"></script>
+</body>
+</html>

@@ -8,6 +8,35 @@
     <style>
         body { font-family: Arial, sans-serif; margin: 30px; background-color: #e1faff; }
         input[type="text"] { width: 65px; text-align: center; padding: 5px; }
+        
+        /* Tarjeta 1: Ecuación característica */
+        .caracteristica {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #fff3de;
+            border-left: 4px solid #ff9800;
+            font-size: 1.1em;
+        }
+
+        /* Tarjeta 2: Raíces m1 y m2 */
+        .raices {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #e3f9e5;
+            border-left: 4px solid #2e7d32;
+            font-size: 1.1em;
+        }
+
+        /* Tarjeta 3: Soluciones linealmente independientes y1 y y2 */
+        .soluciones-li {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #e0f2fe;
+            border-left: 4px solid #0284c7;
+            font-size: 1.1em;
+        }
+
+        /* Tarjeta 4: Solución general */
         .resultado { 
             margin-top: 20px; 
             padding: 15px; 
@@ -16,26 +45,26 @@
             font-size: 1.1em; 
         }
 
-        h1{
+        h1 {
             font-family: 'Comic Sans MS';
             text-align: center;
             color: #991A00;
         }
 
-        .inicio{
+        .inicio {
             font-family: 'Arial';
             text-align: left;
             color: #000000;
             font-size: 20px;
         }
 
-        .termino{
+        .termino {
             font-family: 'Arial';
             color: #000000;
             font-size: 20px;
         }
 
-        #submit{
+        #submit {
             background-color: #af4c8b;
             color: white;
             padding: 10px 20px;
@@ -46,8 +75,8 @@
     </style>
 </head>  
 <body>
-    <h1>Solucion general de una ecuacion diferencial lineal de 2° orden </h1>
-    <p class="inicio">Este programa te da la solcion general de una ecuacion de segundo grado</p>
+    <h1>Solución general de una ecuación diferencial lineal de 2° orden</h1>
+    <p class="inicio">Este programa te da la solución general de una ecuación de segundo grado</p>
 
     <div>
         <p id="ayudaFracciones" style="color: #000000; font-size: 20px; text-align: left; font-family: Arial;">
@@ -55,14 +84,24 @@
         </p>
         <br>
 
- <input type="text" id="c2" placeholder="0"> <span class="termino">y'' +</span> 
-<input type="text" id="c1" placeholder="0"> <span class="termino">y' +</span> 
-<input type="text" id="c0" placeholder="0"> <span class="termino">y = 0</span>
-<br><br>
+        <input type="text" id="c2" placeholder="0"> <span class="termino">y'' +</span> 
+        <input type="text" id="c1" placeholder="0"> <span class="termino">y' +</span> 
+        <input type="text" id="c0" placeholder="0"> <span class="termino">y = 0</span>
+        <br><br>
         
         <button id="submit">Resolver Ecuación Homogénea</button>
     </div>
 
+    <!-- Tarjeta 1: Ecuación característica -->
+    <div id="ecuacion-caracteristica" class="caracteristica" style="display:none;"></div>
+
+    <!-- Tarjeta 2: Raíces m1 y m2 -->
+    <div id="raices" class="raices" style="display:none;"></div>
+
+    <!-- Tarjeta 3: Soluciones linealmente independientes y1 y y2 -->
+    <div id="soluciones-li" class="soluciones-li" style="display:none;"></div>
+
+    <!-- Tarjeta 4: Solución general -->
     <div id="salida" class="resultado" style="display:none;"></div>
 
     <!-- Enlace al archivo JavaScript externo -->
